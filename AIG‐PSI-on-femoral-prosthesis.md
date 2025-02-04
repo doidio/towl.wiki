@@ -55,3 +55,8 @@
 ![image](https://github.com/user-attachments/assets/5cde67e5-06a5-4f7f-a366-fefd0e55e2fb)
 ![image](https://github.com/user-attachments/assets/a38ebbea-248b-4733-8833-314cea25b80c)
 ![image](https://github.com/user-attachments/assets/b5d281c5-f999-4f4c-b3ba-5c395519db46)
+
+> 图5 经线放样曲面CAD造型
+
+![image](https://github.com/user-attachments/assets/d98fc816-4f44-4ca5-bb34-381bf9e160d7)
+![image](https://github.com/user-attachments/assets/fab31e84-a3d1-465a-b9c0-8636fa9cd2f0)
