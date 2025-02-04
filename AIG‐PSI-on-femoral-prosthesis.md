@@ -48,6 +48,7 @@
 
 > 图4a 股骨柄断层模拟
 
+![image](https://github.com/user-attachments/assets/93e17913-297b-47fa-b1ec-a9171d5cf358)
 ![image](https://github.com/user-attachments/assets/8a380b4d-48c0-4587-bab9-8b57cb82fc63)
 ![image](https://github.com/user-attachments/assets/ef7a9fe1-9286-453f-95c3-ec91afe6a14f)
 ![image](https://github.com/user-attachments/assets/10461599-149f-4e5f-bdfa-c7ab10167ddf)
