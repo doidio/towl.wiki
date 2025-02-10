@@ -2,7 +2,7 @@
 
 ## AI自动识别解剖标志
 
-基于HRNet关键点检测神经网络，自动识别CT图像中的股骨颈截骨面、股骨近端髓腔等解剖标志
+基于HRNet关键点检测神经网络，自动识别CT图像中的髋关节中心、股骨颈截骨面、股骨近端髓腔等解剖标志
 
 #### 关键技术：两阶段2D识别定位3D坐标
 
@@ -45,6 +45,7 @@
 > 图3 股骨柄透视模拟
 
 ![image](https://github.com/user-attachments/assets/2e20f7ad-c54b-49bb-a7e9-6be6d26c96de)
+![image](https://github.com/user-attachments/assets/3bbefd87-0639-4f67-9fa5-55bb24dd386d)
 
 > 图4a 股骨柄断层模拟
 
@@ -61,3 +62,6 @@
 
 ![image](https://github.com/user-attachments/assets/d98fc816-4f44-4ca5-bb34-381bf9e160d7)
 ![image](https://github.com/user-attachments/assets/fab31e84-a3d1-465a-b9c0-8636fa9cd2f0)
+![image](https://github.com/user-attachments/assets/e3122ca1-6a2d-481e-8612-3959fd3668e4)
+![image](https://github.com/user-attachments/assets/14c12036-2fa3-40a5-bd62-b252ec6d36cb)
+
