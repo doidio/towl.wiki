@@ -12,15 +12,15 @@
 
 #### 关键技术：股骨髓腔实体建模
 
-1. 根据AI识别的股骨颈口解剖标志，计算截骨面
-    1. 截骨面一：模拟术中股骨颈截骨
-    2. 截骨面二：截除股骨大粗隆碰撞干扰
+1. 根据AI识别的股骨颈口解剖标志，模拟术中股骨颈截骨
 2. 基于皮质骨CT值计算CT图像与截骨面距离场（SDF）的布尔交集
 3. 基于[神经体积场](https://arxiv.org/abs/2305.17134)提取等值面，生成水密封闭、法向一致的高质量流形网格
 
 > 图2 股骨髓腔实体
 
-![image](https://github.com/user-attachments/assets/2654da89-813b-4269-9a03-4439da34c208)
+![image](https://github.com/user-attachments/assets/d159f2d6-4197-4b8a-b20b-01fce561f371)
+![image](https://github.com/user-attachments/assets/e5b99e55-3024-4403-b260-fd12cc45b58a)
+![image](https://github.com/user-attachments/assets/432f1c78-1d3f-45ba-8e80-1cdfda133444)
 
 #### 关键技术：实时仿真和渲染
 
