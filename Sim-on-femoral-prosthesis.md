@@ -21,6 +21,7 @@
 ![image](https://github.com/user-attachments/assets/d159f2d6-4197-4b8a-b20b-01fce561f371)
 ![image](https://github.com/user-attachments/assets/e5b99e55-3024-4403-b260-fd12cc45b58a)
 ![image](https://github.com/user-attachments/assets/432f1c78-1d3f-45ba-8e80-1cdfda133444)
+![image](https://github.com/user-attachments/assets/47a82b79-949f-4034-ac3d-2cc06b62e536)
 
 #### 关键技术：实时仿真和渲染
 
