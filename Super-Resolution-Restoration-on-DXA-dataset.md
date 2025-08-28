@@ -120,11 +120,11 @@ Inferring on 2128439_20158_2_0_TotalBody_12_OrthoKnee_496_128: 100%|============
 ### 评价指标
 
 - PSNR（Peak Signal-to-Noise Ratio）
-  - 峰值信噪比，重建图像与金标准逐像素差值取均方误差后换算到对数域，单位 dB
+  - 峰值信噪比，重建图像与金标准逐像素差值取均方误差后换算到对数域，单位 dB 越高越好
   - 24-26 dB：可接受
   - 26+ dB：优秀
 - SSIM（Structural Similarity Index Measure）
-  - 结构相似性指数，范围 0–1 越高越好。
+  - 结构相似性指数，范围 0–1 越高越好
   - 0.70-0.75：可接受
   - 0.75+：优秀
 - DISTS（Deep Image Structure and Texture Similarity）
