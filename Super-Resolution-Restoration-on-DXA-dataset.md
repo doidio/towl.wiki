@@ -155,18 +155,18 @@ LoFTR 的室外场景预训练模型具有很强的可泛化性，可以直接�
 
 <img width="336" height="256" alt="1119644_20158_2_0_TotalBody_12_OrthoKnee_608_128" src="https://github.com/user-attachments/assets/f461fd0b-000a-464a-ad74-bfe4d0918374" />
 
-> 不同置信度总和（5，55，95）的最优特征匹配区域
+> 超低匹配置信度的不透明全身图（顺一）正常匹配置信度的髋关节局部图（顺二）超高匹配置信度的膝关节局部图（顺三）
 
 ### 分区修复
 
 完整的修复流程，根据局部图估计全身图中最优的髋膝关节区域图像，使用训练好的 8 倍超分辨率模型推理替换，其余图像使用 Lanczos 插值器 8 倍升采样，获得最终拼接图像。
 
-<img width="1344" height="3776" alt="1105532_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/ee27c20b-e1be-4745-9e0a-4f14650b1b86" />
+<img width="168" height="472" alt="1105532_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/ee27c20b-e1be-4745-9e0a-4f14650b1b86" />
 
-<img width="1344" height="3776" alt="1241258_20158_2_0_TotalBody_28" src="https://github.com/user-attachments/assets/850585a3-d00b-44ac-b7b1-385e4842a822" />
+<img width="168" height="472" alt="1241258_20158_2_0_TotalBody_28" src="https://github.com/user-attachments/assets/850585a3-d00b-44ac-b7b1-385e4842a822" />
 
-<img width="1280" height="3776" alt="1304322_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/9cc0f215-73a7-47df-a501-da07dfa3b6d0" />
+<img width="160" height="472" alt="1304322_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/9cc0f215-73a7-47df-a501-da07dfa3b6d0" />
 
-<img width="1280" height="3776" alt="1972768_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/6a4beaee-060d-42a0-80a0-90d6769bdf06" />
+<img width="160" height="472" alt="1972768_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/6a4beaee-060d-42a0-80a0-90d6769bdf06" />
 
-> 最终修复图像
+> 最终修复图像（查看大图）
