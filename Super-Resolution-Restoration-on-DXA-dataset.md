@@ -161,6 +161,8 @@ LoFTR 的室外场景预训练模型具有很强的可泛化性，可以直接�
 
 完整的修复流程，根据局部图估计全身图中最优的髋膝关节区域图像，使用训练好的 8 倍超分辨率模型推理替换，其余图像使用 Lanczos 插值器 8 倍升采样，获得最终拼接图像。
 
+<img width="176" height="472" alt="2180820_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/1ccb24b4-87cd-46f6-a332-35f3323b2d97" />
+
 <img width="168" height="472" alt="1105532_20158_2_0_TotalBody_12" src="https://github.com/user-attachments/assets/ee27c20b-e1be-4745-9e0a-4f14650b1b86" />
 
 <img width="168" height="472" alt="1241258_20158_2_0_TotalBody_28" src="https://github.com/user-attachments/assets/850585a3-d00b-44ac-b7b1-385e4842a822" />
