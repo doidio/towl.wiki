@@ -101,15 +101,15 @@ Pytorch Version: 2.6.0+cu126. Running on gpu NVIDIA RTX A6000, with driver 580.8
 26-08-2025 10:33 PM | INFO: AMP enabled with BF16.
 ```
 ```
-28-08-2025 10:19 AM | INFO: [ epoch:  12 ] [ iter: 80,000 ] [ performance: 0.517 it/s ] [ lr: 2.00e-04 ] [ eta: 24 days, 16:53:43 ] [ l_g_mssim: 5.4545e-02 ] [ l_g_fdl: 6.8784e+00 ] [ l_g_consistency: 1.4120e-02 ] [ l_g_ldl: 4.2229e-04 ] [ l_g_gan: 5.3605e-01 ] [ l_g_total: 7.4836e+00 ] [ l_d_real: 2.7765e-01 ] [ out_d_real: 1.1125e+01 ] [ l_d_fake: 1.0377e+00 ] [ out_d_fake: -8.8125e+00 ] [ l_d_total: 6.5769e-01 ]
-28-08-2025 10:19 AM | INFO: Saving models and training states.
-Inferring on 1009475_20158_3_0_OrthoKnee: 100%|===============================================================================================================================================================================================================================| 199/199 [06:48<00:00,  2.05s/image]
-28-08-2025 10:25 AM | INFO: Validation val
+29-08-2025 10:40 AM | INFO: [ epoch:  19 ] [ iter:116,000 ] [ performance: 0.363 it/s ] [ lr: 2.00e-04 ] [ eta: 24 days, 12:04:44 ] [ l_g_mssim: 4.7366e-02 ] [ l_g_fdl: 6.8854e+00 ] [ l_g_consistency: 1.4580e-02 ] [ l_g_ldl: 4.5028e-04 ] [ l_g_gan: 5.9326e-01 ] [ l_g_total: 7.5411e+00 ] [ l_d_real: 5.3362e-05 ] [ out_d_real: 1.1750e+01 ] [ l_d_fake: 5.0551e-02 ] [ out_d_fake: -1.1875e+01 ] [ l_d_total: 2.5302e-02 ]
+29-08-2025 10:40 AM | INFO: Saving models and training states.
+Inferring on 1009475_20158_3_0_OrthoKnee: 100%|===============================================================================================================================================| 199/199 [13:16<00:00,  4.00s/image]
+29-08-2025 10:54 AM | INFO: Validation val
 
-         # psnr: 28.1184........ Best: 28.1184 @ 80000 iter
-         # ssim: 0.7981........ Best: 0.7981 @ 80000 iter
-         # dists: 0.0835........ Best: 0.0835 @ 74000 iter
-         # topiq: 0.7185........ Best: 0.7185 @ 80000 iter
+         # psnr: 28.0858........ Best: 28.4097 @ 92000 iter
+         # ssim: 0.8036........ Best: 0.8053 @ 104000 iter
+         # dists: 0.0814........ Best: 0.0800 @ 111000 iter
+         # topiq: 0.7243........ Best: 0.7255 @ 109000 iter
 ```
 
 ```
