@@ -117,6 +117,22 @@ Inferring on 2128439_20158_2_0_TotalBody_12_OrthoKnee_496_128: 100%|============
 27-08-2025 12:50 PM | INFO: Inference took 2272.27 seconds, at 0.60 fps.
 ```
 
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_lq" src="https://github.com/user-attachments/assets/9b8320be-086b-4e5e-a1a4-0d66ed8bceee" />
+
+> 模型输入
+
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_1000" src="https://github.com/user-attachments/assets/d2463a4b-d7a4-4c5e-8503-fa81063795a8" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_2000" src="https://github.com/user-attachments/assets/316ca1d5-eea9-4993-bc31-3f1b3231ea6c" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_3000" src="https://github.com/user-attachments/assets/863f9e2e-8968-4a9c-a728-ea4716d424b0" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_5000" src="https://github.com/user-attachments/assets/cd6f39be-f991-4e4a-9b02-9e167dfa5a9b" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_8000" src="https://github.com/user-attachments/assets/c23f1d83-67e9-48af-b3dc-a36168d39cea" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_13000" src="https://github.com/user-attachments/assets/1ce92540-e4f7-40e2-8b66-3fb48489b474" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_21000" src="https://github.com/user-attachments/assets/098e9e32-be4e-494c-8ab5-b124ec846325" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_34000" src="https://github.com/user-attachments/assets/c3f142bd-0256-4a4c-a7a2-871a5af58293" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_55000" src="https://github.com/user-attachments/assets/194aa8d1-323b-40de-938d-ffe0e03ac1a2" />
+
+> 模型输出（学习过程）
+
 ### 评价指标
 
 - PSNR（Peak Signal-to-Noise Ratio）
