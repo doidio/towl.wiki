@@ -35,7 +35,7 @@ DXA 影像设备只有一条狭长的 X 射线束，全身扫描使用较大 FOV
 - 旗舰
   - HAT 2023 冠军模型，对纹理细节极为敏感，PSNR 天花板，需 12GB 以上
 
-选用了 HAT-M 模型
+选用了 HAT-L 模型
 
 ## 数据集准备
 
@@ -75,46 +75,42 @@ GT 图模拟合成 LQ 图的过程，应尽可能还原局部图到全身图的�
 
 ```
 ------------------------ neosr ------------------------
-Pytorch Version: 2.6.0+cu126. Running on gpu NVIDIA RTX A6000, with driver 580.88.
-26-08-2025 10:32 PM | INFO: Dataset [paired] is built.
-26-08-2025 10:32 PM | INFO: Training informations:
--------- Starting model: train_8x
+Pytorch Version: 2.7.0+cu128. Running on gpu NVIDIA RTX A6000, with driver 580.88.
+30-08-2025 01:27 PM | INFO: Dataset [paired] is built.
+30-08-2025 01:27 PM | INFO: Training informations:
+-------- Starting model: train_hat_l
 -------- GPUs detected: 1
 -------- Patch size: 32
--------- Dataset size: 94472
+-------- Dataset size: 94488
 -------- Batch size per gpu: 20
 -------- Accumulated batches: 20
--------- Required iters per epoch: 4724
+-------- Required iters per epoch: 4725
 -------- Total epochs 212 for total iters 1000000.
-26-08-2025 10:32 PM | INFO: Dataset [paired] is built.
-26-08-2025 10:32 PM | INFO: Number of val images/folders: 199
-26-08-2025 10:33 PM | INFO: Using network [hat].
-26-08-2025 10:33 PM | INFO: Using network [metagan].
-26-08-2025 10:33 PM | INFO: Using exponential-moving average.
-26-08-2025 10:33 PM | INFO: Loss [mssim_loss] enabled.
-26-08-2025 10:33 PM | INFO: Loss [fdl_loss] enabled.
-26-08-2025 10:33 PM | INFO: Loss [consistency_loss] enabled.
-26-08-2025 10:33 PM | INFO: Loss [gan_loss] enabled.
-26-08-2025 10:33 PM | INFO: Loss [ldl_loss] enabled.
-26-08-2025 10:33 PM | INFO: Loss [wavelet-guided] enabled.
-26-08-2025 10:33 PM | INFO: Using model [image].
-26-08-2025 10:33 PM | INFO: AMP enabled with BF16.
-```
-```
-29-08-2025 10:40 AM | INFO: [ epoch:  19 ] [ iter:116,000 ] [ performance: 0.363 it/s ] [ lr: 2.00e-04 ] [ eta: 24 days, 12:04:44 ] [ l_g_mssim: 4.7366e-02 ] [ l_g_fdl: 6.8854e+00 ] [ l_g_consistency: 1.4580e-02 ] [ l_g_ldl: 4.5028e-04 ] [ l_g_gan: 5.9326e-01 ] [ l_g_total: 7.5411e+00 ] [ l_d_real: 5.3362e-05 ] [ out_d_real: 1.1750e+01 ] [ l_d_fake: 5.0551e-02 ] [ out_d_fake: -1.1875e+01 ] [ l_d_total: 2.5302e-02 ]
-29-08-2025 10:40 AM | INFO: Saving models and training states.
-Inferring on 1009475_20158_3_0_OrthoKnee: 100%|===============================================================================================================================================| 199/199 [13:16<00:00,  4.00s/image]
-29-08-2025 10:54 AM | INFO: Validation val
-
-         # psnr: 28.0858........ Best: 28.4097 @ 92000 iter
-         # ssim: 0.8036........ Best: 0.8053 @ 104000 iter
-         # dists: 0.0814........ Best: 0.0800 @ 111000 iter
-         # topiq: 0.7243........ Best: 0.7255 @ 109000 iter
+30-08-2025 01:27 PM | INFO: Dataset [paired] is built.
+30-08-2025 01:27 PM | INFO: Number of val images/folders: 187
+30-08-2025 01:27 PM | INFO: Using network [hat].
+30-08-2025 01:27 PM | INFO: Using network [metagan].
+30-08-2025 01:27 PM | INFO: Using exponential-moving average.
+30-08-2025 01:27 PM | INFO: Loss [mssim_loss] enabled.
+30-08-2025 01:28 PM | INFO: Loss [fdl_loss] enabled.
+30-08-2025 01:28 PM | INFO: Loss [consistency_loss] enabled.
+30-08-2025 01:28 PM | INFO: Loss [gan_loss] enabled.
+30-08-2025 01:28 PM | INFO: Loss [ldl_loss] enabled.
+30-08-2025 01:28 PM | INFO: Loss [wavelet-guided] enabled.
+30-08-2025 01:28 PM | INFO: Using model [image].
+30-08-2025 01:28 PM | INFO: AMP enabled with BF16.
 ```
 
 ```
-Inferring on 2128439_20158_2_0_TotalBody_12_OrthoKnee_496_128: 100%|========================================================================================================================| 1361/1361 [37:52<00:00,  1.67s/image]
-27-08-2025 12:50 PM | INFO: Inference took 2272.27 seconds, at 0.60 fps.
+01-09-2025 10:18 AM | INFO: [ epoch:  13 ] [ iter: 72,000 ] [ performance: 0.714 it/s ] [ lr: 2.00e-04 ] [ eta: 18 days, 8:18:57 ] [ l_g_mssim: 9.0640e-02 ] [ l_g_fdl: 7.9671e+00 ] [ l_g_consistency: 2.3340e-02 ] [ l_g_ldl: 4.7869e-03 ] [ l_g_gan: 2.7965e-01 ] [ l_g_total: 8.3656e+00 ] [ l_d_real: 1.1814e-04 ] [ out_d_real: 9.0625e+00 ] [ l_d_fake: 1.6212e-06 ] [ out_d_fake: -1.4000e+01 ] [ l_d_total: 5.9883e-05 ]
+01-09-2025 10:18 AM | INFO: Saving models and training states.
+Inferring on 1009259_20158_2_0_OrthoKnee: 100%|===============================================================================================================================================================================================================================| 187/187 [05:04<00:00,  1.63s/image]
+01-09-2025 10:23 AM | INFO: Validation val
+
+         # psnr: 27.2181........ Best: 27.2181 @ 72000 iter
+         # ssim: 0.8140........ Best: 0.8140 @ 72000 iter
+         # dists: 0.0729........ Best: 0.0724 @ 70000 iter
+         # topiq: 0.6812........ Best: 0.6828 @ 68000 iter
 ```
 
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_lq" src="https://github.com/user-attachments/assets/9b8320be-086b-4e5e-a1a4-0d66ed8bceee" />
