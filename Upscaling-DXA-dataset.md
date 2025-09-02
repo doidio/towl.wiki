@@ -126,6 +126,8 @@ Inferring on 1009259_20158_2_0_OrthoKnee: 100%|=================================
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_21000" src="https://github.com/user-attachments/assets/098e9e32-be4e-494c-8ab5-b124ec846325" />
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_34000" src="https://github.com/user-attachments/assets/c3f142bd-0256-4a4c-a7a2-871a5af58293" />
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_55000" src="https://github.com/user-attachments/assets/194aa8d1-323b-40de-938d-ffe0e03ac1a2" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_89000" src="https://github.com/user-attachments/assets/7da9531d-6577-4346-9f2b-12a42371129d" />
+
 
 > 模型输出（学习过程）
 
