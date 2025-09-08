@@ -102,15 +102,15 @@ Pytorch Version: 2.7.0+cu128. Running on gpu NVIDIA RTX A6000, with driver 580.8
 ```
 
 ```
-01-09-2025 10:18 AM | INFO: [ epoch:  13 ] [ iter: 72,000 ] [ performance: 0.714 it/s ] [ lr: 2.00e-04 ] [ eta: 18 days, 8:18:57 ] [ l_g_mssim: 9.0640e-02 ] [ l_g_fdl: 7.9671e+00 ] [ l_g_consistency: 2.3340e-02 ] [ l_g_ldl: 4.7869e-03 ] [ l_g_gan: 2.7965e-01 ] [ l_g_total: 8.3656e+00 ] [ l_d_real: 1.1814e-04 ] [ out_d_real: 9.0625e+00 ] [ l_d_fake: 1.6212e-06 ] [ out_d_fake: -1.4000e+01 ] [ l_d_total: 5.9883e-05 ]
-01-09-2025 10:18 AM | INFO: Saving models and training states.
-Inferring on 1009259_20158_2_0_OrthoKnee: 100%|===============================================================================================================================================================================================================================| 187/187 [05:04<00:00,  1.63s/image]
-01-09-2025 10:23 AM | INFO: Validation val
+08-09-2025 10:21 AM | INFO: [ epoch:  71 ] [ iter:353,000 ] [ performance: 0.720 it/s ] [ lr: 2.00e-04 ] [ eta: 13 days, 22:39:35 ] [ l_g_mssim: 8.3748e-02 ] [ l_g_fdl: 7.3091e+00 ] [ l_g_consistency: 2.0742e-02 ] [ l_g_ldl: 2.5238e-03 ] [ l_g_gan: 3.7822e-03 ] [ l_g_total: 7.4199e+00 ] [ l_d_real: 3.3642e-07 ] [ out_d_real: 1.5125e+01 ] [ l_d_fake: 2.3246e-07 ] [ out_d_fake: -1.7000e+01 ] [ l_d_total: 2.8444e-07 ] 
+08-09-2025 10:21 AM | INFO: Saving models and training states.
+Inferring on 1009259_20158_2_0_OrthoKnee: 100%|===============================================================================================================================================| 187/187 [05:05<00:00,  1.64s/image]
+08-09-2025 10:26 AM | INFO: Validation val
 
-         # psnr: 27.2181........ Best: 27.2181 @ 72000 iter
-         # ssim: 0.8140........ Best: 0.8140 @ 72000 iter
-         # dists: 0.0729........ Best: 0.0724 @ 70000 iter
-         # topiq: 0.6812........ Best: 0.6828 @ 68000 iter
+         # psnr: 27.5382........ Best: 27.6691 @ 181000 iter
+         # ssim: 0.8318........ Best: 0.8331 @ 299000 iter
+         # dists: 0.0605........ Best: 0.0605 @ 353000 iter
+         # topiq: 0.7318........ Best: 0.7318 @ 353000 iter
 ```
 
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_lq" src="https://github.com/user-attachments/assets/9b8320be-086b-4e5e-a1a4-0d66ed8bceee" />
@@ -127,6 +127,9 @@ Inferring on 1009259_20158_2_0_OrthoKnee: 100%|=================================
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_34000" src="https://github.com/user-attachments/assets/c3f142bd-0256-4a4c-a7a2-871a5af58293" />
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_55000" src="https://github.com/user-attachments/assets/194aa8d1-323b-40de-938d-ffe0e03ac1a2" />
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_89000" src="https://github.com/user-attachments/assets/7da9531d-6577-4346-9f2b-12a42371129d" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_144000" src="https://github.com/user-attachments/assets/3b64a574-489d-494a-949c-dfa56bd66de0" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_233000" src="https://github.com/user-attachments/assets/042c5a1f-2c15-477a-8345-bfe196e3652f" />
+<img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_353000" src="https://github.com/user-attachments/assets/37bc78fc-f1a4-45b1-8c21-666ec25202dc" />
 
 
 > 模型输出（学习过程）
