@@ -11,9 +11,11 @@
 
 <img width="463" alt="image" src="https://github.com/user-attachments/assets/83a2ae29-aab6-423e-bcf1-1a187a79e064" />
 
+> 髂内动脉
+
 <img width="463" alt="image" src="https://github.com/user-attachments/assets/b4b8cebf-c876-48f8-b844-cdf821becf66" />
 
-> 髂内动脉（左）肾动脉（右）
+> 肾动脉
 
 ## 提取血管中心线
 
@@ -31,11 +33,45 @@
 
 切换到`Data`模块，选中根分支`Centerline curve (0)`，右键选择`Export to file`，选择导出目录`Directory`，选择导出格式`Export format`为`(.json)`，点击`Export`导出。
 
-<img width="580" height="384" alt="image" src="https://github.com/user-attachments/assets/bb78db4f-2b78-4652-a65f-d3abf1745b3d" />
+<img width="290" alt="image" src="https://github.com/user-attachments/assets/bb78db4f-2b78-4652-a65f-d3abf1745b3d" />
 
-<img width="450" height="217" alt="image" src="https://github.com/user-attachments/assets/9253e8ba-0c32-4a78-ae6d-5c609ffe7093" />
-
+<img width="225" alt="image" src="https://github.com/user-attachments/assets/9253e8ba-0c32-4a78-ae6d-5c609ffe7093" />
 
 ## 模拟血管吻合
+
+开始模拟之前，准备配置文件`config.toml`格式如下，其中：
+
+```toml
+["髂内动脉"]
+"原始图像" = "../.fs/M.nii.gz"                   # 受体和供体原始DICOM转换的NIFTI文件
+"分割图像" = "../.fs/M_iliac_artery.nii.gz"      # `ITK-SNAP`导出的血管分割NIFTI文件
+"中心线" = "../.fs/M_iliac_artery"               # `SlicerVMTK`模块导出的血管中心线树目录的根路径
+"吻合分支" = "Centerline curve (6).json"         # 中心线树目录中的某一子分支
+"吻合段落" = [0.1, 0.9]                          # 吻合分支的截取比例
+"吻合半径" = 3.9237080753188325                  # （自动生成）吻合处的血管内径
+
+["肾动脉"]
+"原始图像" = "../.fs/F.nii.gz"
+"分割图像" = "../.fs/F_kidney_artery.nii.gz"
+"中心线" = "../.fs/F_kidney_artery"
+"吻合分支" = "Centerline curve (5).json"
+"吻合段落" = [0.4, 1.0]
+"吻合半径" = 2.3387887999368844
+"圆周长差" = 9.958341504145572                   # （自动生成）吻合两段血管的圆周长差
+"侧切长度" = 10.053985449966012                  # （自动生成）较细血管侧面切开的长度
+```
+
+通常受体的髂内动脉较粗，供体的肾动脉较细，血管吻合存在管径差异。吻合时，侧面切开较细的血管，展开修剪呈水滴状，使得 **较细血管周长 + 切开长度 ≈ 较粗血管周长**
+
+#### 定制算法
+
+1. 读取血管中心线的坐标和半径，提取吻合分支和段落，作为模拟段
+2. 变换肾动脉，使其模拟段的始端与髂内动脉重合，且切线方向一致，符合血流连续性要求
+3. 根据模拟段的半径差异计算侧切长度，修正过渡段半径使其均匀变化
+4. 重采样模拟段的距离场，提取等值面重建吻合后的血管模型
+
+<img width="735" alt="image" src="https://github.com/user-attachments/assets/b7ab7c49-66ef-4015-b05a-ba66d783150f" />
+
+> 髂内动脉（左深灰）模拟段（左深红），肾动脉（左浅灰）模拟段（左浅红），吻合后的血管模型（右黄）
 
 ## 模拟血流
