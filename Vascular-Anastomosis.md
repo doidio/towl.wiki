@@ -109,5 +109,7 @@ python vascular/anastomosis.py config.toml
 
 https://github.com/user-attachments/assets/1ad8671a-1a40-4841-8e69-ee8430e027fc
 
+https://github.com/user-attachments/assets/d9605103-6328-4590-9d61-0f50f8c9bbf3
+
 ## 统计分析
 
