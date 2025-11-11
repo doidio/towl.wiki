@@ -107,10 +107,17 @@ Pytorch Version: 2.7.0+cu128. Running on gpu NVIDIA RTX A6000, with driver 580.8
 Inferring on 1009259_20158_2_0_OrthoKnee: 100%|===============================================================================================================================================| 187/187 [05:05<00:00,  1.64s/image]
 08-09-2025 10:26 AM | INFO: Validation val
 
+         # 髋膝双侧拼接训练
          # psnr: 27.5382........ Best: 27.6691 @ 181000 iter
          # ssim: 0.8318........ Best: 0.8331 @ 299000 iter
          # dists: 0.0605........ Best: 0.0605 @ 353000 iter
          # topiq: 0.7318........ Best: 0.7318 @ 353000 iter
+
+         # 髋膝脊柱双侧独立训练
+         # psnr: 27.5184........ Best: 27.5184 @ 74000 iter
+         # ssim: 0.7771........ Best: 0.7838 @ 6000 iter
+         # dists: 0.2230........ Best: 0.2106 @ 6000 iter
+         # topiq: 0.5253........ Best: 0.5316 @ 6000 iter
 ```
 
 <img width="192" height="128" alt="1000458_20158_2_0_OrthoKnee_lq" src="https://github.com/user-attachments/assets/9b8320be-086b-4e5e-a1a4-0d66ed8bceee" />
