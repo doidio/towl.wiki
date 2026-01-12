@@ -31,7 +31,14 @@
 
 > 术前股骨（浅黄）参与配准的术后骨与假体（浅绿）**不**参与配准的术后骨与假体（深绿）术后骨表面采样配准点（红色散点）金属的透视轮廓（浅灰线条）
 
-<img height="600" alt="image" src="https://github.com/user-attachments/assets/ff2e9f8a-725f-4aac-932b-c3a90c5fdfc2" />
+> 采样点远离假体分别大于 5, 10, 15 mm，配准效果不一
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/c6d8631f-f7ab-40c0-a30f-e2494fab586f" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/8feac837-b86d-4f48-9d94-731ad87643a7" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/0dec9f0c-4ef0-40d0-9e50-35c09055eb50" />
+
 
 核心算法是一个基于解剖结构特征剔除与 SDF（有向距离场）加权的抗伪影 ICP 算法。
 
