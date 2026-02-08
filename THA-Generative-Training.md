@@ -97,7 +97,6 @@ Val Epoch 35: L1=0.01056 | PSNR=37.4992 | SSIM=0.9626
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/b8065fae-788b-4bed-a55e-d854487796a3" />
 
 > 重建图（原图编码压缩到潜空间，再解码重建回原图空间）
-> 验证指标（Epoch 35）L1=0.01098 | PSNR=37.6569 | SSIM=0.9718
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/58331790-8091-4020-9c6f-fda006a23a9b" />
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/332d0a10-221c-45ec-99f3-ddfb7985d877" />
@@ -108,3 +107,4 @@ Val Epoch 35: L1=0.01056 | PSNR=37.4992 | SSIM=0.9626
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/411a0cbe-b507-43ee-aaa7-87c40d525de4" />
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/2b0dabb4-644d-4a8c-9bce-e89a02aac7f6" />
 
+> 验证指标（Epoch 35）L1=0.01098 | PSNR=37.6569 | SSIM=0.9718
