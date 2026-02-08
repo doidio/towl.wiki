@@ -1,6 +1,6 @@
 # THA 生成式训练
 
-## 数据集准备
+## 准备数据集
 
 经过术前术后 CT 配对配准，变换提取像素级对应的术区图像：
 
@@ -14,7 +14,7 @@
 <img width="240" alt="1203526_R" src="https://github.com/user-attachments/assets/54f99581-4b4e-4fe0-b3a7-dbe7c2e2d319" />
 <img width="240" alt="1722174_L" src="https://github.com/user-attachments/assets/8b5bfb93-6ba3-4003-a63e-d3c1cb3ae086" />
 
-## 潜在扩散模型（LDM）第一阶段：训练潜空间编码器
+## 第一阶段：训练潜空间编码器（VAE）
 
 数据集的重采样分辨率为 0.5 mm 各向同性，在 ZYX 方向的最大尺寸 [576, 256, 384]，这种尺寸的图像数据通常无法全部加载到单个 GPU 内存。采用 AutoencoderKL 自编码器，4 个 lantent 潜通道 4 倍下采样到 KL 正则化潜空间，压缩图像尺寸到最大 [144, 64, 96, 4]。同时采用分块训练（Patch-based Training）策略以优化显存消耗，编码器只学习尺寸 [128, 128, 128] 的小块图像特征，重建时采用高斯加权滑动窗口（Sliding Window）拼接缝合。
 
@@ -109,3 +109,5 @@ Val Epoch 35: L1=0.01056 | PSNR=37.4992 | SSIM=0.9626
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/2b0dabb4-644d-4a8c-9bce-e89a02aac7f6" />
 
 > 验证指标（Epoch 35）L1=0.01098 | PSNR=37.6569 | SSIM=0.9718 | Scale Factor=2.1348
+
+## 第二阶段：训练条件潜在扩散模型（cLDM）
