@@ -36,7 +36,6 @@
 #### 训练日志
 
 ```bash
-python.exe D:\py\towl\g_tha\b1_train_autoencoder.py --config config.toml 
 Train: 1838, Val: 200
 Train limited: 1838, Val limited: 50
 Epoch 0/499: 100%|██████████| 460/460 [39:13<00:00,  5.12s/it, L1=0.3950, Per.=0.0108, KL=0.0036]
@@ -97,7 +96,8 @@ Val Epoch 35: L1=0.01056 | PSNR=37.4992 | SSIM=0.9626
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/b8065fae-788b-4bed-a55e-d854487796a3" />
 
-> 重建图（原图编码压缩到潜空间，再解码重建回原图空间，Epoch 35 验证指标 L1=0.01098 | PSNR=37.6569 | SSIM=0.9718）
+> 重建图（原图编码压缩到潜空间，再解码重建回原图空间）
+> 验证指标（Epoch 35）L1=0.01098 | PSNR=37.6569 | SSIM=0.9718
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/58331790-8091-4020-9c6f-fda006a23a9b" />
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/332d0a10-221c-45ec-99f3-ddfb7985d877" />
