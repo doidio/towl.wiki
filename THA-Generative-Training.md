@@ -199,3 +199,15 @@ Val Loss: 0.01677
 <img width="576" height="256" alt="image" src="https://github.com/user-attachments/assets/1e44b49c-e75c-4041-b006-a0cee9520f6e" />
 
 <img width="576" height="256" alt="image" src="https://github.com/user-attachments/assets/9d93f515-05fc-4ebe-89b2-ed4f1ca4ad6e" />
+
+## 经验总结
+
+1. 各项同性 0.5mm 分辨率过小，导致图像尺寸太大，显存 48GB 的情况下 batch 数量只能 <2，训练太慢
+   - 改为 1.0mm
+2. 骨盆和截骨股骨头区域没有严格配准，造成训练困惑，模型很快学会了生成严格配准的远端股骨和假体，但近端始终呈烟雾状
+   - 去除术前术后未严格配准部分图像
+3. 术后 CT 金属伪影极难学习，且假体 CT 值极高，导致分布坍缩
+   - 引入伪影消除（MAR）数据增强
+   - 只生成假体的有向距离 SDF 图
+4. 生成图像反归一化到 CT 值，不是正确的骨骼和假体值域，假体难以分割提取
+   - 只生成假体的有向距离 SDF 图
