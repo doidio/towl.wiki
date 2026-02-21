@@ -217,3 +217,4 @@ Val Loss: 0.01677
 #### 改进思路
 
 1. 术后 CT 处理成假体的截断符号距离场 TSDF（Truncated Signed Distance Field），优点很多！上述问题 2345 完美解决！
+2. 采用双独立潜空间扩散模型（Dual-LDM），术前 CT 和术后假体 TSDF 分别训练 VAE，后者去除感知损失和 GAN 损失
