@@ -193,7 +193,6 @@ Cond loading:    D:\py\towl\g_tha\.dataset\pre\val\4000712_R.nii.gz
 Cond encoding:   torch.Size([1, 1, 384, 256, 576])
 Cond encoded:    torch.Size([1, 4, 96, 64, 144])
 LDM generating: 100%|█| 50/50 [00:51<00:00,  1.04s/it, DD
--6.76217794418335 13.03497314453125
 Generated decoding:      torch.Size([1, 4, 96, 64, 144])
 Generated decoded:       torch.Size([1, 1, 384, 256, 576])
 ```
