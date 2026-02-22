@@ -176,6 +176,28 @@ Val Loss: 0.01677
 
 在训练 100+ 小时后进入平台期，生成图像质量不再提升，最佳 MSE=0.012038120741490275，但最佳模型还需要人为审查生成效果。
 
+> 推理生成
+
+```bash
+uv run v1/infer.py --cond dataset/pre/val/4000712_R.nii.gz --save save --no-tiled
+Using device:    cuda
+VAE Loading:     D:\py\towl\g_tha\v1\vae_best.pt
+VAE Epoch:       35
+    L1:          0.010980576537549495
+    PSNR:        37.65691375732422
+    SSIM:        0.9717559814453125
+    Scale:       2.7397111917484103
+LDM loading:     D:\py\towl\g_tha\v1\ldm_best.pt
+LDM Epoch:       134
+Cond loading:    D:\py\towl\g_tha\.dataset\pre\val\4000712_R.nii.gz
+Cond encoding:   torch.Size([1, 1, 384, 256, 576])
+Cond encoded:    torch.Size([1, 4, 96, 64, 144])
+LDM generating: 100%|█| 50/50 [00:51<00:00,  1.04s/it, DD
+-6.76217794418335 13.03497314453125
+Generated decoding:      torch.Size([1, 4, 96, 64, 144])
+Generated decoded:       torch.Size([1, 1, 384, 256, 576])
+```
+
 > 术前条件
 
 <img width="576" height="256" alt="image" src="https://github.com/user-attachments/assets/fd3f73db-8c08-4456-960c-7089ec12a366" />
